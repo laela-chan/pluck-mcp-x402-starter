@@ -1,0 +1,55 @@
+{
+  "domain": "plucklive.com",
+  "url": "https://plucklive.com",
+  "companyName": "Pluck",
+  "description": "Audit Shopify catalogs against 18 TikTok Shop US policy rules before Dec 8 AHR enforcement freezes payouts. Free 25-SKU scanner, AHR calculator, Chrome extension, and 23 x402/MPP/MCP APIs.",
+  "logoUrl": "https://plucklive.com/og.png",
+  "socials": {},
+  "publicEmails": [],
+  "keyPages": {
+    "pricing": true,
+    "docs": true,
+    "careers": false,
+    "blog": false,
+    "llmsTxt": true
+  },
+  "techStack": {
+    "url": "https://plucklive.com/",
+    "hostname": "plucklive.com",
+    "platform": "Custom / Unknown",
+    "payments": [],
+    "pixelsAndAnalytics": [],
+    "marketingAndCommerceApps": [],
+    "hasLiveShoppingWidget": false,
+    "currency": null,
+    "title": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce Agent APIs",
+    "latencyMs": 41
+  },
+  "latencyMs": 87,
+  "dnsIntel": {
+    "domain": "plucklive.com",
+    "httpsReachable": true,
+    "httpStatus": 200,
+    "finalUrl": "https://plucklive.com/",
+    "serverHeader": "Vercel",
+    "poweredBy": null,
+    "dnsProvider": "2-can.njalla.in",
+    "aRecords": [
+      "76.76.21.21"
+    ],
+    "mxRecords": [
+      "mail.plucklive.com"
+    ],
+    "nsRecords": [
+      "2-can.njalla.in",
+      "3-get.njalla.fo",
+      "1-you.njalla.no"
+    ],
+    "hasSpf": false,
+    "spfRecord": null,
+    "hasDmarc": false,
+    "dmarcRecord": null,
+    "securityScore": 50,
+    "latencyMs": 38
+  }
+}
